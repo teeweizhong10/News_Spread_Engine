@@ -1,0 +1,63 @@
+{
+  "market_analysis": {
+    "sector_rotation_detection": true,
+    "correlation_break_threshold": 0.7,
+    "index_divergence_check": true,
+    "currency_impact_weight": "high",
+    "bond_correlation_check": true
+  },
+  
+  "catalyst_intelligence": {
+    "check_supplier_earnings": true,
+    "scan_competitor_events": true,
+    "regulatory_calendar_check": true,
+    "patent_expiry_scan": true,
+    "conference_presentation_analysis": true,
+    "catalyst_credibility_minimum": 7,
+    "days_forward_scan": 45,
+    "days_backward_scan": 30
+  },
+  
+  "volatility_analysis": {
+    "iv_rank_minimum": 30,
+    "iv_percentile_minimum": 25,
+    "detect_iv_compression": true,
+    "skew_analysis": true,
+    "term_structure_analysis": true,
+    "event_vol_premium_check": true,
+    "post_event_vol_crush_scan": true
+  },
+  
+  "sentiment_divergence": {
+    "institutional_vs_retail": true,
+    "option_flow_analysis": true,
+    "dark_pool_threshold": 1000000,
+    "short_interest_extreme": 20,
+    "analyst_lag_detection": true,
+    "social_sentiment_weight": "medium"
+  },
+  
+  "technical_fusion": {
+    "support_catalyst_alignment": true,
+    "volume_precedes_news": true,
+    "relative_strength_confirm": true,
+    "failed_breakout_opportunity": true,
+    "squeeze_detection": true
+  },
+  
+  "risk_parameters": {
+    "max_correlation_to_spy": 0.8,
+    "min_liquidity_score": 7,
+    "max_spread_width": 10,
+    "min_profit_probability": 60,
+    "position_size_limit": 5
+  },
+  
+  "edge_requirements": {
+    "minimum_edge_score": 7,
+    "require_multiple_edges": true,
+    "catalyst_alignment_required": true,
+    "risk_reward_minimum": 1.5,
+    "theta_efficiency_minimum": 0.02
+  }
+}
