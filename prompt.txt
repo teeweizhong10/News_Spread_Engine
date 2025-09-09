@@ -1,0 +1,5 @@
+Find 22 stocks for credit spreads. 2 per SPDR sector.
+Need: $10B+ market cap, liquid options, recent catalyst.
+
+Output exactly:
+STOCKS = ["AAPL", "MSFT", ...]  # 22 total

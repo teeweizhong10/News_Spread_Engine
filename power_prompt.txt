@@ -1,0 +1,30 @@
+Date: TODAY
+Analyze last 30 days for credit spread opportunities.
+
+LAYER 1: CROSS-MARKET INTELLIGENCE
+- Where is money rotating between sectors?
+- What correlations are breaking down?
+- Which stocks are diverging from their index?
+
+LAYER 2: HIDDEN CATALYSTS
+- What supplier earnings imply customer results?
+- What patent expirations create opportunities?
+- What regulatory deadlines are approaching?
+
+LAYER 3: VOLATILITY MISPRICING
+- Where is IV too low for upcoming events?
+- Where is skew showing unusual demand?
+- What stocks have post-earnings vol crush?
+
+LAYER 4: SENTIMENT DIVERGENCE
+- Where do institutions disagree with retail?
+- What stocks have unusual options flow?
+- Where are dark pools accumulating?
+
+Output exactly 22 stocks (2 per SPDR sector) with:
+STOCKS = ["ticker1", "ticker2", ...]
+
+EDGE_REASON = {
+  "ticker1": "Specific edge/catalyst",
+  "ticker2": "Specific edge/catalyst"
+}
