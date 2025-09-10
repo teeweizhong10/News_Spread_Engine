@@ -1,0 +1,15 @@
+CREDIT SPREAD ANALYSIS WITH CATALYSTS - 2025-09-09 23:23
+====================================================================================================
+
+#   Ticker Strikes      PoP%   ROI%   ACTION   CATALYST/EDGE                                     
+----------------------------------------------------------------------------------------------------
+1   AMD    $141/$135    87.0   13.0   WATCH    New product release                               
+2   NVDA   $165/$155    69.9   29.0   SKIP     Revenue beat expectations                         
+3   MRK    $80/$77      75.4   19.0   ENTER    Positive news on vaccine development              
+4   MRK    $80/$74      75.4   13.6   WATCH    Positive news on vaccine development              
+5   COP    $87/$83      73.5   14.9   WATCH    Acquisition announcement                          
+6   COP    $87/$80      73.5   12.0   WATCH    Acquisition announcement                          
+----------------------------------------------------------------------------------------------------
+
+ENTRY INSTRUCTIONS:
+  MRK $80/$77: Enter at market open, exit at 50% profit ($0.24) or 2x loss ($0.96)

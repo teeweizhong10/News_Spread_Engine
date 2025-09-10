@@ -1,0 +1,120 @@
+
+TRADE DECISIONS - 2025-09-09 22:56
+================================================================================
+
+
+TRADE #1: ADBE Bull Put
+-----------------------------------------
+STRIKES:     Sell $315 / Buy $305
+CREDIT:      $1.45 per contract
+MAX RISK:    $8.55 per contract
+WIN RATE:    94.8%
+RETURN:      17.0%
+DAYS LEFT:   24 days
+CATALYST:    Subscription growth momentum
+
+DECISION:    ENTER
+
+HOW TO ENTER:
+1. SELL 1 ADBE $315 Put
+2. BUY 1 ADBE $305 Put
+3. Collect $1.45 credit
+
+MANAGE POSITION:
+- Take profit: Close at $0.72 profit (50% of max)
+- Stop loss: Close if loss reaches $2.90
+- Time exit: Close at 17 days remaining
+
+
+TRADE #2: NVDA Bull Put
+-----------------------------------------
+STRIKES:     Sell $155 / Buy $150
+CREDIT:      $0.57 per contract
+MAX RISK:    $4.43 per contract
+WIN RATE:    85.4%
+RETURN:      12.9%
+DAYS LEFT:   31 days
+CATALYST:    New partnership agreement
+
+DECISION:    WATCH
+
+HOW TO ENTER:
+1. SELL 1 NVDA $155 Put
+2. BUY 1 NVDA $150 Put
+3. Collect $0.57 credit
+
+MANAGE POSITION:
+- Take profit: Close at $0.28 profit (50% of max)
+- Stop loss: Close if loss reaches $1.14
+- Time exit: Close at 24 days remaining
+
+
+TRADE #3: ADBE Bull Put
+-----------------------------------------
+STRIKES:     Sell $332 / Buy $325
+CREDIT:      $1.95 per contract
+MAX RISK:    $5.55 per contract
+WIN RATE:    70.2%
+RETURN:      35.1%
+DAYS LEFT:   17 days
+CATALYST:    Subscription growth momentum
+
+DECISION:    WATCH
+
+HOW TO ENTER:
+1. SELL 1 ADBE $332 Put
+2. BUY 1 ADBE $325 Put
+3. Collect $1.95 credit
+
+MANAGE POSITION:
+- Take profit: Close at $0.97 profit (50% of max)
+- Stop loss: Close if loss reaches $3.90
+- Time exit: Close at 10 days remaining
+
+
+TRADE #4: ADBE Bull Put
+-----------------------------------------
+STRIKES:     Sell $325 / Buy $315
+CREDIT:      $2.05 per contract
+MAX RISK:    $7.95 per contract
+WIN RATE:    76.3%
+RETURN:      25.8%
+DAYS LEFT:   17 days
+CATALYST:    Subscription growth momentum
+
+DECISION:    ENTER
+
+HOW TO ENTER:
+1. SELL 1 ADBE $325 Put
+2. BUY 1 ADBE $315 Put
+3. Collect $2.05 credit
+
+MANAGE POSITION:
+- Take profit: Close at $1.02 profit (50% of max)
+- Stop loss: Close if loss reaches $4.10
+- Time exit: Close at 10 days remaining
+
+
+TRADE #5: NVDA Bull Put
+-----------------------------------------
+STRIKES:     Sell $165 / Buy $155
+CREDIT:      $2.25 per contract
+MAX RISK:    $7.75 per contract
+WIN RATE:    70.4%
+RETURN:      29.0%
+DAYS LEFT:   31 days
+CATALYST:    New partnership agreement
+
+DECISION:    WATCH
+
+HOW TO ENTER:
+1. SELL 1 NVDA $165 Put
+2. BUY 1 NVDA $155 Put
+3. Collect $2.25 credit
+
+MANAGE POSITION:
+- Take profit: Close at $1.12 profit (50% of max)
+- Stop loss: Close if loss reaches $4.50
+- Time exit: Close at 24 days remaining
+
+================================================================================

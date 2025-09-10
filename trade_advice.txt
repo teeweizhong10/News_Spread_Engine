@@ -1,39 +1,31 @@
-Spread 1: TGT Bull Put - 86.0/83.0 strikes
+Spread 1:
 
-1. ENTER
-2. Enter at market open or when TGT price is below $86.00
-3. Profit target: Hold to expiry for 50%
-4. Stop loss: Close position if loss reaches 25%
-5. Risk assessment: The successful holiday season forecast suggests a positive outlook for TGT, reducing the downside risk.
+1. ENTER - This spread has a high probability of profit (POP) at 70.5% and a decent return on investment (ROI) at 29.0%. Given the positive score of 53.9, it seems like a favorable trade to enter.
+2. Entry timing - Enter the trade at the market open on the day of expiration or at a credit price of 2.25 or higher.
+3. Profit target - Aim for a profit of at least 50% before considering closing the position.
+4. Stop loss level - Consider closing the position if the loss reaches 50% of the max loss, which would be around 3.88.
+5. Risk assessment - The catalyst is a new partnership announcement, which can potentially lead to a positive price movement for NVDA, reducing the risk of the trade.
 
-Spread 2: TGT Bull Put - 86.0/82.0 strikes
+Spread 2:
 
-1. WATCH
-2. Watch for a pullback in TGT price to enter closer to $86.00
-3. Profit target: Hold to expiry for 50%
-4. Stop loss: Close position if loss reaches 25%
-5. Risk assessment: Similar to Spread 1, the holiday season forecast provides a favorable backdrop for TGT.
+1. ENTER - This spread also has a high POP at 75.2% and a reasonable ROI at 19.0%. Considering the positive score of 52.8, it could be a good trade to enter.
+2. Entry timing - Enter the trade at the market open on the day of expiration or at a credit price of 1.6 or higher.
+3. Profit target - Aim for a profit of at least 50% before considering closing the position.
+4. Stop loss level - Consider closing the position if the loss reaches 50% of the max loss, which would be around 5.00.
+5. Risk assessment - The catalyst is a new partnership announcement, which can potentially lead to a positive price movement for NVDA, reducing the risk of the trade.
 
-Spread 3: TGT Bull Put - 86.0/80.0 strikes
+Spread 3:
 
-1. SKIP
-2. The wide spread width of 6.0 increases the risk compared to the other TGT spreads
-3. Profit target: Hold to expiry for 50%
-4. Stop loss: Close position if loss reaches 25%
-5. Risk assessment: The holiday season forecast may not completely mitigate the risk of a wider spread.
+1. ENTER - This spread has a high POP at 75.0% and a decent ROI at 19.0%. With a positive score of 52.6, it seems like a favorable trade to enter.
+2. Entry timing - Enter the trade at the market open on the day of expiration or at a credit price of 0.48 or higher.
+3. Profit target - Aim for a profit of at least 50% before considering closing the position.
+4. Stop loss level - Consider closing the position if the loss reaches 50% of the max loss, which would be around 1.26.
+5. Risk assessment - The catalyst is an FDA approval for a new drug, which can significantly impact the stock price of MRK, making it a slightly higher risk trade.
 
-Spread 4: MRK Bull Put - 80.0/77.0 strikes
+Spread 4:
 
-1. ENTER
-2. Enter at market open or when MRK price is below $80.00
-3. Profit target: Hold to expiry for 50%
-4. Stop loss: Close position if loss reaches 25%
-5. Risk assessment: Positive clinical trial results provide a strong catalyst for MRK, lowering the downside risk.
-
-Spread 5: LOW Bull Put - 255.0/245.0 strikes
-
-1. ENTER
-2. Enter at market open or when LOW price is below $255.00
-3. Profit target: Hold to expiry for 50%
-4. Stop loss: Close position if loss reaches 25%
-5. Risk assessment: The e-commerce collaboration news may provide a boost to LOW, reducing the risk of significant losses.
+1. ENTER/WATCH - This spread has a slightly lower score of 50.4, so it may be worth monitoring before making a decision.
+2. Entry timing - Watch for a credit price of 0.72 or higher as an entry point.
+3. Profit target - Aim for a profit of at least 25% before considering closing the position.
+4. Stop loss level - Consider closing the position if the loss reaches 50% of the max loss, which would be around 3.00.
+5. Risk assessment - The catalyst is an FDA approval for a new drug, which can impact the stock price of MRK, making it a slightly higher risk trade compared to the other spreads.

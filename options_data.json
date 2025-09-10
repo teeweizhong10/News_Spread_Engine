@@ -7,29 +7,41 @@
     "expiration": "2025-09-12",
     "contracts": 184
   },
+  "JNJ": {
+    "expiration": "2025-09-12",
+    "contracts": 90
+  },
+  "PFE": {
+    "expiration": "2025-09-12",
+    "contracts": 66
+  },
   "AMZN": {
     "expiration": "2025-09-12",
     "contracts": 100
+  },
+  "HD": {
+    "expiration": "2025-09-12",
+    "contracts": 142
   },
   "GOOGL": {
     "expiration": "2025-09-12",
     "contracts": 136
   },
-  "TSLA": {
-    "expiration": "2025-09-12",
-    "contracts": 218
-  },
   "JPM": {
     "expiration": "2025-09-12",
     "contracts": 112
   },
-  "BAC": {
+  "GS": {
+    "expiration": "2025-09-12",
+    "contracts": 228
+  },
+  "PG": {
     "expiration": "2025-09-12",
     "contracts": 88
   },
-  "WFC": {
+  "KO": {
     "expiration": "2025-09-12",
-    "contracts": 76
+    "contracts": 66
   },
   "V": {
     "expiration": "2025-09-12",
@@ -43,48 +55,32 @@
     "expiration": "2025-09-12",
     "contracts": 150
   },
-  "PFE": {
+  "CVS": {
     "expiration": "2025-09-12",
-    "contracts": 66
+    "contracts": 78
+  },
+  "NVDA": {
+    "expiration": "2025-09-12",
+    "contracts": 142
+  },
+  "AMD": {
+    "expiration": "2025-09-12",
+    "contracts": 146
+  },
+  "XOM": {
+    "expiration": "2025-09-12",
+    "contracts": 92
+  },
+  "COP": {
+    "expiration": "2025-09-12",
+    "contracts": 84
   },
   "MRK": {
     "expiration": "2025-09-12",
     "contracts": 74
   },
-  "ABT": {
-    "expiration": "2025-09-12",
-    "contracts": 102
-  },
   "ABBV": {
     "expiration": "2025-09-12",
     "contracts": 98
-  },
-  "HD": {
-    "expiration": "2025-09-12",
-    "contracts": 142
-  },
-  "LOW": {
-    "expiration": "2025-09-12",
-    "contracts": 106
-  },
-  "TGT": {
-    "expiration": "2025-09-12",
-    "contracts": 104
-  },
-  "CVS": {
-    "expiration": "2025-09-12",
-    "contracts": 78
-  },
-  "COST": {
-    "expiration": "2025-09-12",
-    "contracts": 272
-  },
-  "PG": {
-    "expiration": "2025-09-12",
-    "contracts": 88
-  },
-  "KO": {
-    "expiration": "2025-09-12",
-    "contracts": 66
   }
 }

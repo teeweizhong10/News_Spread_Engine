@@ -220,7 +220,7 @@ async def analyze_all_tickers():
     # Display top 5
     print(f"\nTOP 5 CREDIT SPREADS (REAL CALCULATIONS):")
     print("-"*60)
-    for i, spread in enumerate(all_spreads[:5], 1):
+    for i, spread in enumerate(all_spreads, 1):
         print(f"\n{i}. {spread['ticker']} {spread['type']} ${spread['short_strike']}/{spread['long_strike']}")
         print(f"   Credit: ${spread['net_credit']} | Max Loss: ${spread['max_loss']}")
         print(f"   PoP: {spread['pop']}% | ROI: {spread['roi']}% | Score: {spread['score']}")
