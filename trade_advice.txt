@@ -1,0 +1,39 @@
+Spread 1: TGT Bull Put - 86.0/83.0 strikes
+
+1. ENTER
+2. Enter at market open or when TGT price is below $86.00
+3. Profit target: Hold to expiry for 50%
+4. Stop loss: Close position if loss reaches 25%
+5. Risk assessment: The successful holiday season forecast suggests a positive outlook for TGT, reducing the downside risk.
+
+Spread 2: TGT Bull Put - 86.0/82.0 strikes
+
+1. WATCH
+2. Watch for a pullback in TGT price to enter closer to $86.00
+3. Profit target: Hold to expiry for 50%
+4. Stop loss: Close position if loss reaches 25%
+5. Risk assessment: Similar to Spread 1, the holiday season forecast provides a favorable backdrop for TGT.
+
+Spread 3: TGT Bull Put - 86.0/80.0 strikes
+
+1. SKIP
+2. The wide spread width of 6.0 increases the risk compared to the other TGT spreads
+3. Profit target: Hold to expiry for 50%
+4. Stop loss: Close position if loss reaches 25%
+5. Risk assessment: The holiday season forecast may not completely mitigate the risk of a wider spread.
+
+Spread 4: MRK Bull Put - 80.0/77.0 strikes
+
+1. ENTER
+2. Enter at market open or when MRK price is below $80.00
+3. Profit target: Hold to expiry for 50%
+4. Stop loss: Close position if loss reaches 25%
+5. Risk assessment: Positive clinical trial results provide a strong catalyst for MRK, lowering the downside risk.
+
+Spread 5: LOW Bull Put - 255.0/245.0 strikes
+
+1. ENTER
+2. Enter at market open or when LOW price is below $255.00
+3. Profit target: Hold to expiry for 50%
+4. Stop loss: Close position if loss reaches 25%
+5. Risk assessment: The e-commerce collaboration news may provide a boost to LOW, reducing the risk of significant losses.

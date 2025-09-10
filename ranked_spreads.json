@@ -1,0 +1,200 @@
+[
+  {
+    "ticker": "JPM",
+    "type": "Bull Put",
+    "strike": 150.0,
+    "expiration": "2025-09-12",
+    "pop": 83,
+    "roi": 44,
+    "score": 67.4
+  },
+  {
+    "ticker": "COST",
+    "type": "Bull Put",
+    "strike": 540.0,
+    "expiration": "2025-09-12",
+    "pop": 81,
+    "roi": 42,
+    "score": 65.4
+  },
+  {
+    "ticker": "PG",
+    "type": "Bull Put",
+    "strike": 85.0,
+    "expiration": "2025-09-12",
+    "pop": 82,
+    "roi": 31,
+    "score": 61.599999999999994
+  },
+  {
+    "ticker": "MSFT",
+    "type": "Bull Put",
+    "strike": 260.0,
+    "expiration": "2025-09-12",
+    "pop": 78,
+    "roi": 35,
+    "score": 60.8
+  },
+  {
+    "ticker": "V",
+    "type": "Bull Put",
+    "strike": 190.0,
+    "expiration": "2025-09-12",
+    "pop": 79,
+    "roi": 29,
+    "score": 59.0
+  },
+  {
+    "ticker": "CVS",
+    "type": "Bull Put",
+    "strike": 40.0,
+    "expiration": "2025-09-12",
+    "pop": 79,
+    "roi": 29,
+    "score": 59.0
+  },
+  {
+    "ticker": "UNH",
+    "type": "Bull Put",
+    "strike": 155.0,
+    "expiration": "2025-09-12",
+    "pop": 81,
+    "roi": 23,
+    "score": 57.800000000000004
+  },
+  {
+    "ticker": "GOOGL",
+    "type": "Bull Put",
+    "strike": 80.0,
+    "expiration": "2025-09-12",
+    "pop": 85,
+    "roi": 16,
+    "score": 57.4
+  },
+  {
+    "ticker": "TSLA",
+    "type": "Bull Put",
+    "strike": 50.0,
+    "expiration": "2025-09-12",
+    "pop": 79,
+    "roi": 25,
+    "score": 57.4
+  },
+  {
+    "ticker": "MRK",
+    "type": "Bull Put",
+    "strike": 55.0,
+    "expiration": "2025-09-12",
+    "pop": 69,
+    "roi": 38,
+    "score": 56.6
+  },
+  {
+    "ticker": "TGT",
+    "type": "Bull Put",
+    "strike": 55.0,
+    "expiration": "2025-09-12",
+    "pop": 64,
+    "roi": 44,
+    "score": 56.0
+  },
+  {
+    "ticker": "PFE",
+    "type": "Bull Put",
+    "strike": 15.0,
+    "expiration": "2025-09-12",
+    "pop": 66,
+    "roi": 40,
+    "score": 55.6
+  },
+  {
+    "ticker": "MA",
+    "type": "Bull Put",
+    "strike": 300.0,
+    "expiration": "2025-09-12",
+    "pop": 62,
+    "roi": 44,
+    "score": 54.8
+  },
+  {
+    "ticker": "AMZN",
+    "type": "Bull Put",
+    "strike": 115.0,
+    "expiration": "2025-09-12",
+    "pop": 69,
+    "roi": 29,
+    "score": 53.0
+  },
+  {
+    "ticker": "ABT",
+    "type": "Bull Put",
+    "strike": 70.0,
+    "expiration": "2025-09-12",
+    "pop": 69,
+    "roi": 29,
+    "score": 53.0
+  },
+  {
+    "ticker": "HD",
+    "type": "Bull Put",
+    "strike": 220.0,
+    "expiration": "2025-09-12",
+    "pop": 70,
+    "roi": 22,
+    "score": 50.8
+  },
+  {
+    "ticker": "LOW",
+    "type": "Bull Put",
+    "strike": 140.0,
+    "expiration": "2025-09-12",
+    "pop": 68,
+    "roi": 25,
+    "score": 50.8
+  },
+  {
+    "ticker": "AAPL",
+    "type": "Bull Put",
+    "strike": 110.0,
+    "expiration": "2025-09-12",
+    "pop": 67,
+    "roi": 19,
+    "score": 47.8
+  },
+  {
+    "ticker": "KO",
+    "type": "Bull Put",
+    "strike": 40.0,
+    "expiration": "2025-09-12",
+    "pop": 60,
+    "roi": 27,
+    "score": 46.8
+  },
+  {
+    "ticker": "WFC",
+    "type": "Bull Put",
+    "strike": 40.0,
+    "expiration": "2025-09-12",
+    "pop": 62,
+    "roi": 22,
+    "score": 46.0
+  },
+  {
+    "ticker": "BAC",
+    "type": "Bull Put",
+    "strike": 25.0,
+    "expiration": "2025-09-12",
+    "pop": 60,
+    "roi": 22,
+    "score": 44.8
+  },
+  {
+    "ticker": "ABBV",
+    "type": "Bull Put",
+    "strike": 100.0,
+    "expiration": "2025-09-12",
+    "pop": 60,
+    "roi": 16,
+    "score": 42.4
+  }
+]
